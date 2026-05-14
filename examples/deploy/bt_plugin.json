@@ -1,0 +1,82 @@
+{
+    "name": "KIFTD网盘系统",
+    "title": "KIFTD - 开源个人/团队网盘系统",
+    "description": "KIFTD是一款便捷、开源、功能完善的个人/团队网盘系统，支持多用户、多存储、WebDAV等功能",
+    "author": "Your Name",
+    "homepage": "https://github.com/your-repo/kiftd",
+    "version": "2.0.0",
+    "default": true,
+    "image": "icon.png",
+    "plugin_auth": [
+        "admin"
+    ],
+    "auth_config": [],
+    "tabs": [
+        {
+            "title": "设置",
+            "href": "settings.html"
+        },
+        {
+            "title": "关于",
+            "href": "about.html"
+        }
+    ],
+    "install": {
+        "php_version": "8.1",
+        "extensions": [
+            "redis",
+            "fileinfo",
+            "mbstring",
+            "exif",
+            "zip",
+            "curl",
+            "pdo",
+            "pdo_mysql",
+            "gd",
+            "imagick"
+        ],
+        "functions": [
+            "putenv",
+            "proc_open",
+            "passthru",
+            "exec",
+            "shell_exec",
+            "system",
+            "proc_terminate"
+        ],
+        "disable_functions": [],
+        "php_extensions": {
+            "redis": true,
+            "fileinfo": true,
+            "mbstring": true,
+            "exif": true,
+            "zip": true,
+            "pdo_mysql": true,
+            "gd": true
+        }
+    },
+    "databases": [
+        {
+            "type": "mysql",
+            "version": "5.7"
+        }
+    ],
+    "commands": {
+        "install": "bash scripts/install.sh",
+        "update": "bash scripts/update.sh",
+        "uninstall": "bash scripts/uninstall.sh"
+    },
+    "services": [],
+    "ports": [],
+    "config": {
+        "version": "2.0.0",
+        "setup": false,
+        "domain": "",
+        "db_name": "kiftd",
+        "db_user": "kiftd",
+        "db_pass": "",
+        "ssl": false,
+        "ssl_cert": "",
+        "ssl_key": ""
+    }
+}
